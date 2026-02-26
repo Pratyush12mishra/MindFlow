@@ -38,4 +38,45 @@ app/certs/prod-ca-2021.crt
 venv/
 
 
+# -------------------
+# Python
+# -------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+.eggs/
+build/
+develop-eggs/
+downloads/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg
+.installed.cfg
+
+# Python virtual environments
+venv/
+.venv/
+
+# SQLite database
+*.db
+
+# Alembic
+alembic/versions/*.pyc
+
+# Mypy / type checking
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
 
